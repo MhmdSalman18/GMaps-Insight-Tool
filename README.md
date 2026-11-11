@@ -3,6 +3,8 @@
 
 ## Description
 
+
+
 The GMaps Insight Tool is a Python-based scraper using Playwright to extract business data from Google Maps. This tool can scrape information such as business names, addresses, websites, phone numbers, reviews count, and average reviews.
 
 ## Features
